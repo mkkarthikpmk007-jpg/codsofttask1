@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- ============================================================
+       ANTI-GRAVITY PORTFOLIO — Karthik M K
+       Modern personal portfolio with floating animations
+  ============================================================ -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Karthik M K — Electronics & Computer Engineering student, Web Developer, Full Stack Developer, and VLSI enthusiast. View my portfolio, skills, and internship certificates." />
+    <title>Karthik M K | Anti-Gravity Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <!-- ============================================================
+       BACKGROUND PARTICLES (decorative floating orbs)
+  ============================================================ -->
+    <div class="bg-particles" aria-hidden="true">
+        <span class="particle p1"></span>
+        <span class="particle p2"></span>
+        <span class="particle p3"></span>
+        <span class="particle p4"></span>
+        <span class="particle p5"></span>
+        <span class="particle p6"></span>
+        <span class="particle p7"></span>
+        <span class="particle p8"></span>
+    </div>
+
+    <!-- ============================================================
+       NAVIGATION HEADER
+  ============================================================ -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <!-- Logo / Brand -->
+            <a href="#hero" class="nav-logo" id="nav-logo">
+                <span class="logo-icon">&#9889;</span>
+                <span class="logo-text">MK Karthik</span>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="nav-links" id="nav-links" aria-label="Main Navigation">
+                <a href="#hero" class="nav-link" id="nav-home">Home</a>
+                <a href="#skills" class="nav-link" id="nav-skills">Skills</a>
+                <a href="#tools" class="nav-link" id="nav-tools">Tools</a>
+                <a href="#certificates" class="nav-link" id="nav-certs">Certificates</a>
+                <a href="#footer" class="nav-link nav-contact-btn" id="nav-contact">Contact</a>
+            </nav>
+
+            <!-- Mobile hamburger toggle -->
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ============================================================
+       HERO SECTION
+  ============================================================ -->
+    <section class="hero" id="hero">
+        <div class="hero-container">
+
+            <!-- Left: Text Introduction -->
+            <div class="hero-text" id="hero-text">
+                <p class="hero-greeting" id="hero-greeting">Hello, Universe &#128075;</p>
+                <h1 class="hero-name" id="hero-name">Karthik M K</h1>
+                <p class="hero-tagline" id="hero-tagline">
+                    Web Developer &nbsp;&middot;&nbsp; Full Stack Engineer &nbsp;&middot;&nbsp; VLSI Enthusiast
+                </p>
+                <p class="hero-bio" id="hero-bio">
+                    Floating between code and circuits &mdash; I build elegant web experiences
+                    and explore the depths of digital hardware design.
+                </p>
+
+                <!-- Email badge -->
+                <a href="mailto:karthikmk@example.com" class="hero-email" id="hero-email">
+                    <span class="email-icon">&#9993;</span>
+                    mkkarthikpmk007@gmail.com
+                </a>
+
+                <!-- CTA Buttons -->
+                <div class="hero-cta" id="hero-cta">
+                    <a href="#certificates" class="btn btn-primary" id="btn-view-work">View My Work</a>
+                    <a href="#skills" class="btn btn-ghost" id="btn-skills">Explore Skills</a>
+                </div>
+            </div>
+
+            <!-- Right: 3D Floating Boy Character -->
+            <div class="hero-visual" id="hero-visual">
+                <!-- Glow ring behind character -->
+                <div class="glow-ring" aria-hidden="true"></div>
+
+                <!-- The floating astronaut boy -->
+                <div class="astronaut-wrapper" id="astronaut-wrapper">
+                    <img src="assets/avatar3d.png" alt="3D boy avatar floating in zero gravity" class="astronaut-img"
+                        id="astronaut-img" />
+                </div>
+
+                <!-- Floating orbit dots -->
+                <div class="orbit-container" aria-hidden="true">
+                    <span class="orbit-dot od1"></span>
+                    <span class="orbit-dot od2"></span>
+                    <span class="orbit-dot od3"></span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="scroll-indicator" id="scroll-indicator" aria-label="Scroll down">
+            <span class="scroll-dot"></span>
+        </div>
+    </section>
+
+    <!-- ============================================================
+       SKILLS SECTION
+  ============================================================ -->
+    <section class="section skills-section" id="skills">
+        <div class="section-container">
+
+            <!-- Section Header -->
+            <div class="section-header" id="skills-header">
+                <span class="section-tag">What I Know</span>
+                <h2 class="section-title" id="skills-title">Skills &amp; Languages</h2>
+                <p class="section-subtitle">A floating constellation of technologies I work with</p>
+            </div>
+
+            <!-- Skills Grid -->
+            <div class="skills-grid" id="skills-grid">
+
+                <!-- Each skill card floats with a unique animation delay -->
+                <div class="skill-card float-delay-0" id="skill-c">
+                    <div class="skill-icon">&#128295;</div>
+                    <span class="skill-name">C</span>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="--fill: 85%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card float-delay-1" id="skill-python">
+                    <div class="skill-icon">&#128013;</div>
+                    <span class="skill-name">Python</span>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="--fill: 80%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card float-delay-2" id="skill-html">
+                    <div class="skill-icon">&#127758;</div>
+                    <span class="skill-name">HTML</span>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="--fill: 95%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card float-delay-3" id="skill-css">
+                    <div class="skill-icon">&#127912;</div>
+                    <span class="skill-name">CSS</span>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="--fill: 90%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card float-delay-4" id="skill-java">
+                    <div class="skill-icon">&#9749;</div>
+                    <span class="skill-name">Java</span>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="--fill: 75%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card float-delay-5" id="skill-verilog">
+                    <div class="skill-icon">&#9881;&#65039;</div>
+                    <span class="skill-name">Verilog</span>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="--fill: 70%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card float-delay-6" id="skill-shell">
+                    <div class="skill-icon">&#128187;</div>
+                    <span class="skill-name">Shell Scripting</span>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="--fill: 78%"></div>
+                    </div>
+                </div>
+
+            </div><!-- /skills-grid -->
+        </div>
+    </section>
+
+    <!-- ============================================================
+       TOOLS SECTION
+  ============================================================ -->
+    <section class="section tools-section" id="tools">
+        <div class="section-container">
+
+            <div class="section-header" id="tools-header">
+                <span class="section-tag">My Arsenal</span>
+                <h2 class="section-title" id="tools-title">Recent Tools</h2>
+                <p class="section-subtitle">Industry-grade tools I work with regularly</p>
+            </div>
+
+            <div class="tools-grid" id="tools-grid">
+
+                <!-- Xilinx Vivado -->
+                <div class="tool-card float-delay-0" id="tool-vivado">
+                    <div class="tool-glow"></div>
+                    <div class="tool-icon-wrap">
+                        <span class="tool-icon">&#128300;</span>
+                    </div>
+                    <h3 class="tool-name">Xilinx Vivado</h3>
+                    <p class="tool-desc">
+                        FPGA design, synthesis, and implementation suite.
+                        Used for digital circuit design and simulation.
+                    </p>
+                    <span class="tool-badge">FPGA Design</span>
+                </div>
+
+                <!-- Magic VLSI -->
+                <div class="tool-card float-delay-2" id="tool-magic">
+                    <div class="tool-glow"></div>
+                    <div class="tool-icon-wrap">
+                        <span class="tool-icon">&#129516;</span>
+                    </div>
+                    <h3 class="tool-name">Magic VLSI</h3>
+                    <p class="tool-desc">
+                        VLSI layout editor for IC design. Used for chip-level
+                        physical design and DRC checks.
+                    </p>
+                    <span class="tool-badge">VLSI Layout</span>
+                </div>
+
+            </div><!-- /tools-grid -->
+        </div>
+    </section>
+
+    <!-- ============================================================
+       INTERNSHIPS & CERTIFICATES SECTION
+  ============================================================ -->
+    <section class="section certs-section" id="certificates">
+        <div class="section-container">
+
+            <div class="section-header" id="certs-header">
+                <span class="section-tag">My Journey</span>
+                <h2 class="section-title" id="certs-title">Internships &amp; Certifications</h2>
+                <p class="section-subtitle">Real-world experiences that shaped my skills</p>
+            </div>
+
+            <div class="certs-grid" id="certs-grid">
+
+                <!-- CERTIFICATE 1: CodSoft -->
+                <div class="cert-card float-delay-0" id="cert-codsoft">
+                    <div class="cert-shimmer"></div>
+                    <div class="cert-img-wrap" id="cert-wrap-codsoft">
+                        <img src="assets/certificates/codsoft.png" alt="CodSoft Web Development Internship Offer Letter"
+                            class="cert-img" id="cert-img-codsoft" loading="lazy" />
+                        <div class="cert-img-overlay">
+                            <span class="cert-zoom-icon">&#128269;</span>
+                        </div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-org">CodSoft</span>
+                        <h3 class="cert-title-text">Web Development Internship</h3>
+                        <p class="cert-meta">
+                            <span class="cert-date">&#128197; Jul 5 &ndash; Aug 5, 2026</span>
+                            <span class="cert-mode">&#127758; Virtual</span>
+                        </p>
+                        <p class="cert-id">ID: BY26RY215937</p>
+                    </div>
+                </div>
+
+                <!-- CERTIFICATE 2: Decode Labs -->
+                <div class="cert-card float-delay-2" id="cert-decode">
+                    <div class="cert-shimmer"></div>
+                    <div class="cert-img-wrap" id="cert-wrap-decode">
+                        <img src="assets/certificates/decodelabs.png"
+                            alt="Decode Labs Full Stack Development Internship Offer Letter" class="cert-img"
+                            id="cert-img-decode" loading="lazy" />
+                        <div class="cert-img-overlay">
+                            <span class="cert-zoom-icon">&#128269;</span>
+                        </div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-org">Decode Labs</span>
+                        <h3 class="cert-title-text">Full Stack Development Internship</h3>
+                        <p class="cert-meta">
+                            <span class="cert-date">&#128197; Jul 5 &ndash; Aug 5, 2026</span>
+                            <span class="cert-mode">&#127758; Remote / Virtual</span>
+                        </p>
+                        <p class="cert-id">hr@decodelabs.tech</p>
+                    </div>
+                </div>
+
+                <!-- CERTIFICATE 3: InternPe -->
+                <div class="cert-card float-delay-4" id="cert-internpe">
+                    <div class="cert-shimmer"></div>
+                    <div class="cert-img-wrap" id="cert-wrap-internpe">
+                        <img src="assets/certificates/internpe.png"
+                            alt="InternPe VLSI Internship Completion Certificate" class="cert-img"
+                            id="cert-img-internpe" loading="lazy" />
+                        <div class="cert-img-overlay">
+                            <span class="cert-zoom-icon">&#128269;</span>
+                        </div>
+                    </div>
+                    <div class="cert-info">
+                        <span class="cert-org">InternPe</span>
+                        <h3 class="cert-title-text">VLSI Internship Completion Certificate</h3>
+                        <p class="cert-meta">
+                            <span class="cert-date">&#128197; Jun 29 &ndash; Jul 13, 2026</span>
+                            <span class="cert-mode">&#9881;&#65039; VLSI Domain</span>
+                        </p>
+                        <p class="cert-id">CID: IPI#83645</p>
+                    </div>
+                </div>
+
+            </div><!-- /certs-grid -->
+        </div>
+    </section>
+
+    <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+    <footer class="footer" id="footer">
+        <div class="footer-container">
+
+            <!-- Footer Brand -->
+            <div class="footer-brand" id="footer-brand">
+                <span class="footer-logo">&#9889; MK Karthik</span>
+                <p class="footer-tagline">Floating ideas into reality.</p>
+            </div>
+
+            <!-- Footer Contact -->
+            <div class="footer-contact" id="footer-contact">
+                <p class="footer-label">Get In Touch</p>
+                <a href="mailto:karthikmk@example.com" class="footer-email" id="footer-email-link">
+                    &#9993; karthikmk@example.com
+                </a>
+            </div>
+
+            <!-- Footer Links -->
+            <div class="footer-links" id="footer-links">
+                <a href="#hero" class="footer-nav-link" id="flink-home">Home</a>
+                <a href="#skills" class="footer-nav-link" id="flink-skills">Skills</a>
+                <a href="#tools" class="footer-nav-link" id="flink-tools">Tools</a>
+                <a href="#certificates" class="footer-nav-link" id="flink-certs">Certificates</a>
+            </div>
+
+        </div>
+
+        <!-- Bottom bar -->
+        <div class="footer-bottom" id="footer-bottom">
+            <p>&copy; 2026 Karthik M K. All rights reserved. Crafted with &#9749; and zero gravity.</p>
+        </div>
+    </footer>
+
+    <!-- ============================================================
+       LIGHTBOX (Certificate fullscreen viewer)
+  ============================================================ -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Certificate viewer">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Close lightbox">&#10005;</button>
+        <img class="lightbox-img" id="lightbox-img" src="" alt="Certificate fullscreen view" />
+    </div>
+
+    <!-- Main Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
